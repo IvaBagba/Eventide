@@ -77,6 +77,10 @@ El cliente configura destinos Android, escritorio JVM, iOS y web (JS/Wasm). La c
 
 Este repositorio es el punto de entrada documental. El código y su evolución permanecen en los dos repositorios originales.
 
+## Roadmap coordinado
+
+La evolución se documenta donde reside el código: [roadmap de la API](https://github.com/IvaBagba/Eventide_Api#roadmap) y [roadmap del cliente](https://github.com/IvaBagba/Eventide_App#roadmap). La primera prioridad compartida es consolidar seguridad, contratos y estabilidad; las nuevas funcionalidades dependen de esa base.
+
 ## Estado y alcance
 
 Eventide es un proyecto académico funcional a nivel de implementación. Incorpora validación de credenciales con BCrypt y comprobaciones de rol y visibilidad en los servicios. El modelo de autenticación de sesión y la autorización integral requieren endurecimiento antes de un uso en producción.
